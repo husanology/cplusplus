@@ -9,6 +9,7 @@ int main(){
     std::cout << x << '\n';
     std::cout <<y;
 
+
     //to store decomal: use double
     double price = 10.99;
     double gpa = 2.545;
@@ -31,5 +32,10 @@ int main(){
     std::cout << "Hello " << name;
     std::cout << " You are " << age << " years old.";
     std::cout << "You are pretty young for the world yk.";
+
+     //for a value to be constant
+    const double pi = 3.1415926536;
+    const int speed_of_light = 3;
+
     return 0;
 }
