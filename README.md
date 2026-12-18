@@ -1,2 +1,2 @@
 Yo bro! 
-This is nothing just my own shit...m just tryna learn lil bit CPP..like idk why am doing ts but let it be a side quest...lessgoo!!
+This is me learning C++ from scratch, writing code, breaking shit, fixing bugs, and slowly getting better at this programming game, we're gonna master this shit and absolutely rock it. YAYYYYYY, lessgoooo!!!
