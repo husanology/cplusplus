@@ -4,6 +4,7 @@ using namespace std;
 int main(){
 
     //to return the result of an arithmetic operation (+,-,*,/)
+    //follows BODMAS
 
     int students = 66;
 
