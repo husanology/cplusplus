@@ -7,7 +7,7 @@ int main(){
     int age = 10;
 
     std::cout << x << '\n';
-    std::cout <<y;
+    std::cout <<y << std::endl;
 
 
     //to store decomal: use double
