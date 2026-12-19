@@ -1,0 +1,12 @@
+# Ignore compiled C++ executable files
+*.exe
+
+# Ignore object files
+*.o
+*.obj
+
+# Ignore debugging files
+*.pdb
+
+# Ignore VS Code workspace settings (optional)
+.vscode/
