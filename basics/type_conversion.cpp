@@ -73,8 +73,8 @@ int main(){
 
     //integer to string
 
-    int b = 78;
-    string B = to_string(b);
+    int c = 78;
+    string B = to_string(c);
 
     cout << B << endl;
 
