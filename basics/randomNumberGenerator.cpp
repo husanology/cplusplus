@@ -7,7 +7,7 @@ int main(){
 
     srand(time(NULL));
 
-    int num = (rand()%6)+1;
+    int num = (rand()%6)+1; //for a random number between 1 & 6
     
     cout << num;
 
